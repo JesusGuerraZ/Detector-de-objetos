@@ -1,0 +1,9 @@
+{
+  "num_classes": 3,
+  "model_file": "object_classifier_model.h5",
+  "class_names": [
+    "balon",
+    "cubo rubik",
+    "vaso"
+  ]
+}

@@ -1,0 +1,18 @@
+version: '3.8'
+
+services:
+  object-classifier:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: object_classifier
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./results:/app/results
+    working_dir: /app
+    stdin_open: true
+    tty: true
+    environment:
+      - PYTHONUNBUFFERED=1
+    command: /bin/bash
